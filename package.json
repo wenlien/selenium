@@ -15,11 +15,11 @@
     "eslint-plugin-no-only-tests": "^2.4.0",
     "eslint-plugin-node": "^11.1.0",
     "eslint-plugin-prettier": "^3.2.0",
-    "express": "^4.17.1",
+    "express": "^4.21.2",
     "identity-obj-proxy": "^3.0.0",
     "jasmine": "4.1.0",
-    "mocha": "^9.2.2",
-    "multer": "^1.4.5-lts.1",
+    "mocha": "^11.7.5",
+    "multer": "^2.0.2",
     "prettier": "^3.0.3",
     "react-scripts": "5.0.1",
     "serve-index": "^1.9.1",
@@ -43,7 +43,7 @@
     "@types/react-dom": "^18.2.7",
     "@types/react-modal": "^3.16.0",
     "@types/react-router-dom": "^5.3.3",
-    "graphql": "^16.7.1",
+    "graphql": "^16.12.0",
     "graphql.macro": "^1.4.2",
     "jszip": "^3.7.1",
     "pretty-ms": "^7.0.1",
@@ -53,8 +53,8 @@
     "react-router-dom": "^6.17.0",
     "rimraf": "^2.7.1",
     "source-map-explorer": "^2.5.3",
-    "tmp": "^0.2.1",
+    "tmp": "^0.2.4",
     "ts-standard": "^12.0.2",
-    "ws": "^8.8.1"
+    "ws": "^8.18.3"
   }
 }
